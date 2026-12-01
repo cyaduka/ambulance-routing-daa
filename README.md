@@ -15,7 +15,7 @@ A C++17 emergency dispatcher that finds the **fastest route from an incident to 
 - **Dynamic-programming baselines:** Bellman-Ford and Floyd-Warshall, raced against Dijkstra on the same graphs.
 - **Many-patient allocation:** greedy vs **maximum bipartite matching** (augmenting paths) with a golden-hour limit.
 - **96 automated tests** (Phase II), including a brute-force oracle and a 100,000-junction stress test.
-- **Zero-dependency Windows GUI** (Win32 + GDI+), with a prebuilt `.exe` in [Releases](../../releases).
+- **Zero-dependency Windows GUI** (Win32 + GDI+), with a prebuilt `.exe` in [`release/AmbulanceGUI.zip`](release/AmbulanceGUI.zip).
 
 ## 🧠 Algorithms
 
@@ -58,7 +58,7 @@ Keys: `1`–`4` switch tabs, `Space` dispatches, `R` makes a new random city.
 
 ## 🚀 Getting started
 
-**Just run it (Windows):** download `AmbulanceGUI.zip` from [Releases](../../releases), unzip, double-click `AmbulanceGUI.exe` (keep the `data` folder next to it).
+**Just run it (Windows):** download [`release/AmbulanceGUI.zip`](release/AmbulanceGUI.zip), unzip, double-click `AmbulanceGUI.exe` (keep the `data` folder next to it).
 
 **Build the console version (any OS, needs a C++17 compiler and make):**
 
@@ -86,6 +86,7 @@ build.bat        :: or: mingw32-make
 | [`phase-2/`](phase-2) | Phase II: DP algorithms, many-patient allocation, benchmarks, 96 checks, charts, docs |
 | [`gui/`](gui) | Windows GUI; `src/core` is the Phase II algorithm code unchanged, `src/gui` is the interface |
 | [`docs/`](docs) | Project report, presentation and poster (PDF) |
+| [`release/`](release) | Prebuilt Windows GUI (`AmbulanceGUI.exe` + data, zipped) |
 
 Each folder has its own README, and `phase-*/docs/` contains the design, code walkthrough, testing results and limitations.
 
