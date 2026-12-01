@@ -1,0 +1,18 @@
+# Map positions for dehradun_city.txt, one line per junction in the same order.
+# x y name   (x grows to the right, y grows downwards, any scale)
+15
+50 48 Clock Tower
+36 70 ISBT
+16 58 Prem Nagar
+30 40 Ballupur
+54 30 Rajpur Road
+66 44 Survey Chowk
+60 62 Dharampur
+74 72 Jogiwala
+90 56 Raipur
+84 26 Sahastradhara Rd
+6 20 Bidholi (UPES)
+24 90 Clement Town
+44 86 Kargi Chowk
+60 9 Mussoorie Diversion
+86 90 Doiwala Road

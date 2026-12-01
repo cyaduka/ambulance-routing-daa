@@ -1,0 +1,4 @@
+# Rush hour: 8 patients (junction of each, in arrival order).
+# Use with dehradun_city.txt and a 15-minute limit.
+8
+5 1 4 4 0 1 11 1

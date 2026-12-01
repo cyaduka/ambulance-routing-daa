@@ -1,0 +1,15 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+ambulance
+run_tests
+bench
+results.csv
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

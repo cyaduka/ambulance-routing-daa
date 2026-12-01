@@ -1,0 +1,55 @@
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: none loaded
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 1
+City file path: data/scenarios/stress_50000.txt
+  Loaded 50000 junctions, 100000 roads, 40 hospitals.
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/stress_50000.txt  (50000 junctions, 100000 roads, 40 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 5
+
+  Comparing all algorithms from incident junction 0 (V=50000, E=100000)
+
+  Algorithm                             Time (ms)     Operations   Best ETA   Agrees
+  Dijkstra (array)  O(V^2)               8224.529     2500200000         49      yes
+  Dijkstra (heap)   O((V+E) log V)         17.792         264140         49      yes
+  Bellman-Ford      O(V*E)                 11.438        2200000         49      yes
+  Floyd-Warshall    O(V^3)           skipped (city too large)
+
+  'Agrees' = same shortest time to every junction as Dijkstra (heap).
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/stress_50000.txt  (50000 junctions, 100000 roads, 40 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 0
+Goodbye.

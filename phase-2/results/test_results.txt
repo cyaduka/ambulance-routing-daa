@@ -1,0 +1,111 @@
+
+== Part A: case files x 4 algorithms ==
+PASS array  01_normal_nearest_full
+PASS heap  01_normal_nearest_full
+PASS bellman  01_normal_nearest_full
+PASS floyd  01_normal_nearest_full
+PASS array  02_normal_nearest_free
+PASS heap  02_normal_nearest_free
+PASS bellman  02_normal_nearest_free
+PASS floyd  02_normal_nearest_free
+PASS array  03_boundary_single_junction
+PASS heap  03_boundary_single_junction
+PASS bellman  03_boundary_single_junction
+PASS floyd  03_boundary_single_junction
+PASS array  04_boundary_unreachable
+PASS heap  04_boundary_unreachable
+PASS bellman  04_boundary_unreachable
+PASS floyd  04_boundary_unreachable
+PASS array  05_boundary_all_full
+PASS heap  05_boundary_all_full
+PASS bellman  05_boundary_all_full
+PASS floyd  05_boundary_all_full
+PASS array  06_boundary_no_hospitals
+PASS heap  06_boundary_no_hospitals
+PASS bellman  06_boundary_no_hospitals
+PASS floyd  06_boundary_no_hospitals
+PASS array  07_boundary_zero_minute_road
+PASS heap  07_boundary_zero_minute_road
+PASS bellman  07_boundary_zero_minute_road
+PASS floyd  07_boundary_zero_minute_road
+PASS array  08_tie_more_beds_wins
+PASS heap  08_tie_more_beds_wins
+PASS bellman  08_tie_more_beds_wins
+PASS floyd  08_tie_more_beds_wins
+PASS array  09_tie_smaller_junction_wins
+PASS heap  09_tie_smaller_junction_wins
+PASS bellman  09_tie_smaller_junction_wins
+PASS floyd  09_tie_smaller_junction_wins
+PASS array  10_adversarial_direct_road_is_slower
+PASS heap  10_adversarial_direct_road_is_slower
+PASS bellman  10_adversarial_direct_road_is_slower
+PASS floyd  10_adversarial_direct_road_is_slower
+PASS array  11_adversarial_parallel_roads_and_loop
+PASS heap  11_adversarial_parallel_roads_and_loop
+PASS bellman  11_adversarial_parallel_roads_and_loop
+PASS floyd  11_adversarial_parallel_roads_and_loop
+PASS array  12_invalid_negative_minutes
+PASS heap  12_invalid_negative_minutes
+PASS bellman  12_invalid_negative_minutes
+PASS floyd  12_invalid_negative_minutes
+PASS array  13_invalid_junction_out_of_range
+PASS heap  13_invalid_junction_out_of_range
+PASS bellman  13_invalid_junction_out_of_range
+PASS floyd  13_invalid_junction_out_of_range
+PASS array  14_invalid_not_a_number
+PASS heap  14_invalid_not_a_number
+PASS bellman  14_invalid_not_a_number
+PASS floyd  14_invalid_not_a_number
+PASS array  15_invalid_file_ends_early
+PASS heap  15_invalid_file_ends_early
+PASS bellman  15_invalid_file_ends_early
+PASS floyd  15_invalid_file_ends_early
+PASS array  16_invalid_incident_missing_junction
+PASS heap  16_invalid_incident_missing_junction
+PASS bellman  16_invalid_incident_missing_junction
+PASS floyd  16_invalid_incident_missing_junction
+PASS array  17_invalid_zero_junctions
+PASS heap  17_invalid_zero_junctions
+PASS bellman  17_invalid_zero_junctions
+PASS floyd  17_invalid_zero_junctions
+PASS array  18_invalid_extra_numbers
+PASS heap  18_invalid_extra_numbers
+PASS bellman  18_invalid_extra_numbers
+PASS floyd  18_invalid_extra_numbers
+PASS array  missing_file
+
+== Part B: incident list files ==
+PASS 01_valid
+PASS 02_invalid_wrong_count
+PASS 03_invalid_bad_junction
+PASS 04_invalid_empty
+PASS 05_invalid_zero_patients
+PASS 06_invalid_not_a_number
+
+== Part C: allocation cases ==
+PASS C1 greedy strands patient B
+PASS C1 matching serves both
+PASS C1 matching total ETA is 10 + 5 = 15
+PASS C2 greedy respects 2 beds
+PASS C2 matching respects 2 beds
+PASS C3 unreachable patient not served
+PASS C4 limit 0 serves only the patient at the hospital
+PASS C5 no hospitals, nobody served
+PASS C6 full hospital skipped
+
+== Part D: 300 random cities, all algorithms agree, routes valid ==
+PASS D1 heap, Bellman-Ford and Floyd-Warshall match array Dijkstra on all 300 cities
+PASS D2 every route is a real path whose length equals the reported ETA
+
+== Part E: 500 random allocations vs brute-force oracle ==
+PASS E1 matching always serves the maximum possible (equals brute force)
+PASS E2 every plan respects beds and the time limit
+PASS E3 greedy never beats the maximum (sanity)
+     note: greedy served fewer than the maximum in 19 of 500 cases
+
+== Part F: stress test ==
+PASS F1 100,000 junctions / 400,000 roads: every junction reached
+PASS F2 heap Dijkstra finishes in under 2 seconds (took 75 ms)
+PASS F3 a hospital is chosen on the large city
+
+96 / 96 passed

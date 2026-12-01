@@ -1,0 +1,3 @@
+# three patients in arrival order
+3
+4 0 9

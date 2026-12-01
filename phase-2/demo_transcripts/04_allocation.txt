@@ -1,0 +1,67 @@
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: none loaded
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 1
+City file path: data/scenarios/dehradun_city.txt
+  Loaded 15 junctions, 24 roads, 5 hospitals.
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/dehradun_city.txt  (15 junctions, 24 roads, 5 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 4
+  1. Read incidents from a file
+  2. Type them in
+  Choice: 1
+  Incident file path: data/scenarios/incidents_rush_hour.txt
+  Time limit in minutes (-1 = no limit) [Enter = 60]: 15
+
+  #    Incident   | Greedy               | Max matching        
+  ---------------------------------------------------------------
+  1    J5         | J5, 0 min            | J7, 10 min          
+  2    J1         | J11, 7 min           | J5, 12 min          
+  3    J4         | J5, 5 min            | J13, 9 min          
+  4    J4         | J5, 5 min            | J13, 9 min          
+  5    J0         | J5, 4 min            | J5, 4 min           
+  6    J1         | NOT SERVED           | J5, 12 min          
+  7    J11        | NOT SERVED           | J11, 0 min          
+  8    J1         | NOT SERVED           | J5, 12 min          
+  ---------------------------------------------------------------
+  Summary         | served 5 of 8        | served 8 of 8       
+                  | total ETA 21         | total ETA 68        
+
+  Matching serves 3 more patient(s): greedy gave early patients beds that later patients needed.
+  Apply the matching plan (reduce beds)? (y/n): n
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/dehradun_city.txt  (15 junctions, 24 roads, 5 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 0
+Goodbye.

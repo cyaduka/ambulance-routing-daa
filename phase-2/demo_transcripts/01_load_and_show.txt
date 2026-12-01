@@ -1,0 +1,55 @@
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: none loaded
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 1
+City file path: data/scenarios/dehradun_city.txt
+  Loaded 15 junctions, 24 roads, 5 hospitals.
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/dehradun_city.txt  (15 junctions, 24 roads, 5 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 2
+
+  File: data/scenarios/dehradun_city.txt
+  Junctions: 15   Roads: 24   Default incident: 1
+
+  #     Junction   Free beds 
+  1     5          4         
+  2     13         2         
+  3     7          3         
+  4     11         1         
+  5     10         1         
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/dehradun_city.txt  (15 junctions, 24 roads, 5 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 0
+Goodbye.

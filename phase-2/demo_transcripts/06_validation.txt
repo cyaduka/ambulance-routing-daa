@@ -1,0 +1,103 @@
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: none loaded
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 3
+  No city loaded yet. Use option 1 (load) or 7 (generate) first.
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: none loaded
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 1
+City file path: no_such_file.txt
+  Could not load: cannot open file: no_such_file.txt
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: none loaded
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 1
+City file path: data/scenarios/dehradun_city.txt
+  Loaded 15 junctions, 24 roads, 5 hospitals.
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/dehradun_city.txt  (15 junctions, 24 roads, 5 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 3
+Incident junction (0-14) [Enter = 1]: abc
+  Please type a whole number.
+Incident junction (0-14) [Enter = 1]: 99
+  Please type a number from 0 to 14.
+Incident junction (0-14) [Enter = 1]: 0
+  Algorithm:
+    1. Dijkstra (array)  O(V^2)
+    2. Dijkstra (heap)   O((V+E) log V)
+    3. Bellman-Ford      O(V*E)
+    4. Floyd-Warshall    O(V^3)
+  Choice [Enter = 2]: 7
+  Please type a number from 1 to 4.
+  Choice [Enter = 2]: 2
+
+  ------------------- DISPATCH -------------------
+  Incident at junction 0
+  Algorithm: Dijkstra (heap)   O((V+E) log V)
+  Computed in 0.002 ms, 64 operations
+  Send to hospital at junction 5 (4 free bed(s))
+  ETA: 4 minutes
+  Route: 0 -> 5
+  ------------------------------------------------
+  Admit the patient (uses one bed)? (y/n): maybe
+  Please type y or n.
+  Admit the patient (uses one bed)? (y/n): n
+
+==================== AMBULANCE DISPATCH SYSTEM ====================
+City: data/scenarios/dehradun_city.txt  (15 junctions, 24 roads, 5 hospitals)
+  1. Load city file
+  2. Show city and hospital beds
+  3. Dispatch one incident
+  4. Allocate many patients (greedy vs matching)
+  5. Compare all shortest-path algorithms
+  6. Update hospital beds
+  7. Generate a random city
+  8. Run benchmark experiments
+  9. Export last result to CSV
+  0. Exit
+Choose an option: 12
+  Please type a number from 0 to 9.
+Choose an option: 0
+Goodbye.

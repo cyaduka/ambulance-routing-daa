@@ -1,0 +1,42 @@
+# Sample city loosely based on Dehradun (travel times are made up for testing).
+#  0 Clock Tower        5 Survey Chowk          10 Bidholi
+#  1 ISBT               6 Dharampur             11 Clement Town
+#  2 Prem Nagar         7 Jogiwala              12 Kargi Chowk
+#  3 Ballupur           8 Raipur                13 Mussoorie Diversion
+#  4 Rajpur Road        9 Sahastradhara Road    14 Doiwala Road
+# junctions roads
+15 24
+# from to minutes
+0 5 4
+0 1 8
+0 4 5
+0 6 6
+1 2 9
+1 11 7
+1 12 6
+2 3 6
+2 10 14
+3 0 7
+3 4 8
+4 13 9
+4 5 5
+5 6 4
+6 7 6
+7 8 7
+7 14 10
+8 9 8
+9 13 15
+12 11 5
+12 6 9
+14 12 12
+10 3 20
+9 4 11
+# hospitals: junction free-beds
+5
+5 4
+13 2
+7 3
+11 1
+10 1
+# incident junction (ISBT)
+1
